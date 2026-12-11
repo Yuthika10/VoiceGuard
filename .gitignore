@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Audio and datasets (too large / licensed / private)
+data/
+datasets/
+*.wav
+*.mp3
+*.ogg
+*.opus
+*.flac
+*.m4a
+
+# Personal recordings - never publish
+my_clips/
+own_voice/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets
+.env

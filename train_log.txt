@@ -1,0 +1,77 @@
+/usr/local/lib/python3.13/dist-packages/pyworld/__init__.py:13: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+[   20s] 11 user files, 162 user windows, 959 external clips
+[   20s] Genetic algorithm: which feature blocks, how many Gaussians?
+[  159s]    100001110 MFCC+SPEC+PHASE                  K=32 extDevEER=0.098 yourFilesEER=0.070 fit=0.886
+[  203s]    000100011 dLFCC                            K=64 extDevEER=0.154 yourFilesEER=0.070 fit=0.878
+[  222s]    000011001 ddLFCC+SPEC                      K=16 extDevEER=0.098 yourFilesEER=0.070 fit=0.896
+[  249s]    101111001 MFCC+LFCC+dLFCC+ddLFCC+SPEC      K=16 extDevEER=0.056 yourFilesEER=0.056 fit=0.894
+[  295s]    111010011 MFCC+dMFCC+LFCC+ddLFCC           K=64 extDevEER=0.056 yourFilesEER=0.113 fit=0.876
+[  301s]    000011100 ddLFCC+SPEC+PHASE                K= 8 extDevEER=0.126 yourFilesEER=0.113 fit=0.851
+[  307s]    010001100 dMFCC+SPEC+PHASE                 K= 8 extDevEER=0.154 yourFilesEER=0.056 fit=0.865
+[  366s]    011111011 dMFCC+LFCC+dLFCC+ddLFCC+SPEC     K=64 extDevEER=0.070 yourFilesEER=0.056 fit=0.887
+[  372s]    000101100 dLFCC+SPEC+PHASE                 K= 8 extDevEER=0.217 yourFilesEER=0.113 fit=0.805
+[  393s]    111010110 MFCC+dMFCC+LFCC+ddLFCC+PHASE     K=32 extDevEER=0.070 yourFilesEER=0.014 fit=0.908
+[  439s]    110100111 MFCC+dMFCC+dLFCC+PHASE           K=64 extDevEER=0.070 yourFilesEER=0.056 fit=0.897
+[  453s]    010000110 dMFCC+PHASE                      K=32 extDevEER=0.112 yourFilesEER=0.000 fit=0.924
+[  467s]    010010010 dMFCC+ddLFCC                     K=32 extDevEER=0.126 yourFilesEER=0.183 fit=0.826
+[  525s]    110110111 MFCC+dMFCC+dLFCC+ddLFCC+PHASE    K=64 extDevEER=0.070 yourFilesEER=0.113 fit=0.859
+[  581s]    111010111 MFCC+dMFCC+LFCC+ddLFCC+PHASE     K=64 extDevEER=0.070 yourFilesEER=0.113 fit=0.859
+[  643s]    101011111 MFCC+LFCC+ddLFCC+SPEC+PHASE      K=64 extDevEER=0.084 yourFilesEER=0.126 fit=0.845
+[  652s]    110100001 MFCC+dMFCC+dLFCC                 K=16 extDevEER=0.070 yourFilesEER=0.113 fit=0.879
+[  668s]    011000110 dMFCC+LFCC+PHASE                 K=32 extDevEER=0.098 yourFilesEER=0.070 fit=0.886
+[  696s]    111111010 MFCC+dMFCC+LFCC+dLFCC+ddLFCC+SPEC K=32 extDevEER=0.070 yourFilesEER=0.113 fit=0.849
+[  712s]    100100110 MFCC+dLFCC+PHASE                 K=32 extDevEER=0.098 yourFilesEER=0.056 fit=0.893
+[  725s]    011111001 dMFCC+LFCC+dLFCC+ddLFCC+SPEC     K=16 extDevEER=0.070 yourFilesEER=0.126 fit=0.852
+[  750s]    101011110 MFCC+LFCC+ddLFCC+SPEC+PHASE      K=32 extDevEER=0.056 yourFilesEER=0.000 fit=0.922
+[  761s]    111010001 MFCC+dMFCC+LFCC+ddLFCC           K=16 extDevEER=0.070 yourFilesEER=0.070 fit=0.890
+[  773s]    001111001 LFCC+dLFCC+ddLFCC+SPEC           K=16 extDevEER=0.056 yourFilesEER=0.056 fit=0.904
+[  790s]    110000110 MFCC+dMFCC+PHASE                 K=32 extDevEER=0.084 yourFilesEER=0.113 fit=0.872
+[  808s]    111000110 MFCC+dMFCC+LFCC+PHASE            K=32 extDevEER=0.098 yourFilesEER=0.056 fit=0.883
+[  826s]    010100110 dMFCC+dLFCC+PHASE                K=32 extDevEER=0.168 yourFilesEER=0.014 fit=0.879
+[  845s]    001001110 LFCC+SPEC+PHASE                  K=32 extDevEER=0.098 yourFilesEER=0.000 fit=0.921
+[  850s]    010100100 dMFCC+dLFCC+PHASE                K= 8 extDevEER=0.154 yourFilesEER=0.126 fit=0.830
+[  863s]    110000010 MFCC+dMFCC                       K=32 extDevEER=0.084 yourFilesEER=0.113 fit=0.882
+[  867s]    100000100 MFCC+PHASE                       K= 8 extDevEER=0.140 yourFilesEER=0.056 fit=0.882
+[  887s]    101100110 MFCC+LFCC+dLFCC+PHASE            K=32 extDevEER=0.084 yourFilesEER=0.056 fit=0.890
+[  895s]    010000101 dMFCC+PHASE                      K=16 extDevEER=0.154 yourFilesEER=0.000 fit=0.903
+[  923s]    111011110 MFCC+dMFCC+LFCC+ddLFCC+SPEC+PHASE K=32 extDevEER=0.084 yourFilesEER=0.056 fit=0.870
+[  940s]    101000110 MFCC+LFCC+PHASE                  K=32 extDevEER=0.070 yourFilesEER=0.000 fit=0.935
+[  959s]    010001110 dMFCC+SPEC+PHASE                 K=32 extDevEER=0.056 yourFilesEER=0.056 fit=0.914
+[  976s]    010010110 dMFCC+ddLFCC+PHASE               K=32 extDevEER=0.126 yourFilesEER=0.070 fit=0.872
+[  997s]    101001110 MFCC+LFCC+SPEC+PHASE             K=32 extDevEER=0.098 yourFilesEER=0.000 fit=0.911
+[ 1002s]    010000100 dMFCC+PHASE                      K= 8 extDevEER=0.168 yourFilesEER=0.014 fit=0.889
+[ 1021s]    010101010 dMFCC+dLFCC+SPEC                 K=32 extDevEER=0.098 yourFilesEER=0.000 fit=0.921
+[ 1033s]    010000010 dMFCC                            K=32 extDevEER=0.112 yourFilesEER=0.056 fit=0.906
+[ 1047s]    101000010 MFCC+LFCC                        K=32 extDevEER=0.084 yourFilesEER=0.000 fit=0.938
+[ 1087s]    011000111 dMFCC+LFCC+PHASE                 K=64 extDevEER=0.084 yourFilesEER=0.126 fit=0.865
+[ 1134s]    010001111 dMFCC+SPEC+PHASE                 K=64 extDevEER=0.084 yourFilesEER=0.000 fit=0.928
+[ 1150s]    000001010 SPEC                             K=32 extDevEER=0.189 yourFilesEER=0.282 fit=0.755
+[ 1171s]    110101010 MFCC+dMFCC+dLFCC+SPEC            K=32 extDevEER=0.042 yourFilesEER=0.014 fit=0.932
+[ 1192s]    101001010 MFCC+LFCC+SPEC                   K=32 extDevEER=0.070 yourFilesEER=0.070 fit=0.900
+[ 1230s]    010001011 dMFCC+SPEC                       K=64 extDevEER=0.084 yourFilesEER=0.070 fit=0.903
+[ 1244s]    001000110 LFCC+PHASE                       K=32 extDevEER=0.112 yourFilesEER=0.169 fit=0.839
+[ 1255s]    011001101 dMFCC+LFCC+SPEC+PHASE            K=16 extDevEER=0.084 yourFilesEER=0.000 fit=0.918
+[ 1274s]    110001010 MFCC+dMFCC+SPEC                  K=32 extDevEER=0.070 yourFilesEER=0.056 fit=0.907
+[ 1292s]    110110010 MFCC+dMFCC+dLFCC+ddLFCC          K=32 extDevEER=0.070 yourFilesEER=0.239 fit=0.805
+[ 1301s]    110101100 MFCC+dMFCC+dLFCC+SPEC+PHASE      K= 8 extDevEER=0.112 yourFilesEER=0.056 fit=0.866
+[ 1321s]    010011010 dMFCC+ddLFCC+SPEC                K=32 extDevEER=0.070 yourFilesEER=0.000 fit=0.935
+[ 1374s]    011011011 dMFCC+LFCC+ddLFCC+SPEC           K=64 extDevEER=0.070 yourFilesEER=0.113 fit=0.869
+[ 1415s]    101010011 MFCC+LFCC+ddLFCC                 K=64 extDevEER=0.056 yourFilesEER=0.014 fit=0.935
+[ 1415s] GA chose ['MFCC', 'LFCC'] K = 32
+[ 1415s] Leave-one-file-out evaluation
+[ 1431s]    3ed4dbf2-WhatsApp_Ptt_2026-10-20_at_11.4 real  LLR as-is=+1.32 noise=+2.29 mp3=+1.36
+[ 1444s]    8af7f901-WhatsApp_Ptt_2026-10-20_at_11.5 real  LLR as-is=-0.12 noise=+0.19 mp3=-0.09
+[ 1456s]    8e96960e-WhatsApp_Ptt_2026-10-20_at_11.5 real  LLR as-is=+1.45 noise=+1.63 mp3=+1.57
+[ 1469s]    b0726925-test_sample2.wav                real  LLR as-is=+1.01 noise=+0.97 mp3=+1.14
+[ 1484s]    c93b30d8-WhatsApp_Ptt_2026-10-20_at_12.5 real  LLR as-is=+1.52 noise=+2.79 mp3=+1.49
+[ 1497s]    2683c2b0-ElevenLabs_2026-10-20T11_31_44_ FAKE  LLR as-is=-3.35 noise=-1.91 mp3=-3.39
+[ 1509s]    4320183c-ElevenLabs_2026-10-20T11_40_57_ FAKE  LLR as-is=-8.56 noise=-7.55 mp3=-8.42
+[ 1522s]    630c6ea3-test_sample1.wav                FAKE  LLR as-is=-2.56 noise=-1.57 mp3=-2.47
+[ 1539s]    7a53b855-ElevenLabs_2026-10-20T11_39_27_ FAKE  LLR as-is=-2.69 noise=-1.30 mp3=-2.68
+[ 1553s]    7c2dd2b8-ElevenLabs_2026-10-20T11_42_32_ FAKE  LLR as-is=-4.19 noise=-2.00 mp3=-4.29
+[ 1568s]    e1412f1f-ElevenLabs_2026-10-20T11_37_15_ FAKE  LLR as-is=-2.20 noise=-1.90 mp3=-2.23
+[ 1572s] Leave-one-file-out summary: {'as-is': {'correct': 11, 'total': 11, 'gmm_only_correct': 10}, 'noise': {'correct': 11, 'total': 11, 'gmm_only_correct': 11}, 'mp3': {'correct': 11, 'total': 11, 'gmm_only_correct': 10}}
+[ 1572s] Final model on everything
+[ 1585s] external held-out voices EER: 0.189
+[ 1585s] done
